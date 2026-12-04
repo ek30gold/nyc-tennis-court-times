@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T03:46:42-05:00",
+ "generated_at": "2026-12-04T02:46:11-05:00",
  "weather": {
   "precip_now": 0,
   "precip_last_6h_mm": 0,
-  "temperature_c": 2.4,
-  "wind_kmh": 5.8,
-  "gust_kmh": 10.4
+  "temperature_c": 8.3,
+  "wind_kmh": 9.9,
+  "gust_kmh": 20.5
  },
  "closures": [],
  "scores": [
@@ -111,7 +111,7 @@
     "Park upkeep: strong (94% of 34 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.04,
+   "score": 0.05,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -687,7 +687,7 @@
     "Park upkeep: mixed (81% of 42 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.05,
+   "score": 0.06,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -723,7 +723,7 @@
     "Park upkeep: strong (91% of 223 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.04,
+   "score": 0.05,
    "coverage": "lore",
    "demand_source": "none"
   },
