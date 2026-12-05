@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T12:02:52-05:00",
+ "generated_at": "2026-12-05T18:05:02-05:00",
  "weather": {
   "precip_now": 0,
   "precip_last_6h_mm": 0,
-  "temperature_c": 17.1,
-  "wind_kmh": 13.4,
-  "gust_kmh": 31.3
+  "temperature_c": 14.7,
+  "wind_kmh": 11.3,
+  "gust_kmh": 24.8
  },
  "closures": [],
  "scores": [
@@ -20,10 +20,10 @@
     "Pickleball courts on site too",
     "Restroom ~53 m: Crocheron Park Zone 1",
     "Water ~45 m",
-    "Park upkeep: mixed (88% of 25 inspections passed, 2024+)"
+    "Park upkeep: mixed (88% of 26 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -38,10 +38,10 @@
     "Restroom ~109 m: Shore Road Park Zone 4",
     "Water ~121 m",
     "Subway ~689 m: Bay Ridge-95 St",
-    "Park upkeep: mixed (86% of 50 inspections passed, 2024+)"
+    "Park upkeep: mixed (87% of 53 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -58,8 +58,8 @@
     "Water ~35 m",
     "Park upkeep: poor (65% of 34 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -76,7 +76,7 @@
     "Subway ~512 m: Cleveland St"
    ],
    "band": "walk-on",
-   "score": 0.29,
+   "score": 0.31,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -90,10 +90,10 @@
     "Clay, Rubber - lit for night play",
     "Restroom ~5 m: Sunken Meadow",
     "Water ~18 m",
-    "Park upkeep: strong (100% of 24 inspections passed, 2024+)"
+    "Park upkeep: strong (100% of 25 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -108,10 +108,10 @@
     "Restroom ~199 m: Fort Greene Park Zone 3",
     "Water ~17 m",
     "Subway ~381 m: Fulton St",
-    "Park upkeep: strong (94% of 34 inspections passed, 2024+)"
+    "Park upkeep: strong (94% of 35 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.54,
+   "band": "closed",
+   "score": 0.27,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -126,10 +126,10 @@
     "Restroom ~47 m: Crotona Tennis House & Courts",
     "Water ~34 m",
     "Subway ~661 m: 174 St",
-    "Park upkeep: strong (98% of 118 inspections passed, 2024+)"
+    "Park upkeep: strong (98% of 124 inspections passed, 2024+)"
    ],
    "band": "short",
-   "score": 0.49,
+   "score": 0.5,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -143,10 +143,10 @@
     "Asphalt - lit for night play",
     "Restroom ~197 m: Brookville Park Playground",
     "Water ~179 m",
-    "Park upkeep: mixed (83% of 23 inspections passed, 2024+)"
+    "Park upkeep: mixed (84% of 25 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -160,10 +160,10 @@
     "Asphalt, Hard Top",
     "Restroom ~514 m: Playground",
     "Water ~44 m",
-    "Park upkeep: mixed (80% of 66 inspections passed, 2024+)"
+    "Park upkeep: mixed (81% of 68 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.42,
+   "band": "closed",
+   "score": 0.61,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -178,10 +178,10 @@
     "Restroom ~77 m: Astoria Park Zone 1",
     "Water ~28 m",
     "Subway ~812 m: Astoria Blvd",
-    "Park upkeep: strong (91% of 23 inspections passed, 2024+)"
+    "Park upkeep: mixed (88% of 25 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.36,
+   "band": "closed",
+   "score": 0.42,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -196,10 +196,10 @@
     "Restroom ~107 m: Fort Washington Park Zone 2A",
     "Water ~48 m",
     "Subway ~561 m: 175 St",
-    "Park upkeep: mixed (78% of 40 inspections passed, 2024+)"
+    "Park upkeep: mixed (78% of 41 inspections passed, 2024+)"
    ],
-   "band": "walk-on",
-   "score": 0.33,
+   "band": "closed",
+   "score": 0.54,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -213,10 +213,10 @@
     "Asphalt",
     "Restroom ~348 m: E.M.T. Christopher J. Prescott Playground",
     "Water ~23 m",
-    "Park upkeep: strong (94% of 33 inspections passed, 2024+)"
+    "Park upkeep: strong (94% of 34 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -232,8 +232,8 @@
     "Water ~42 m",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -247,10 +247,10 @@
     "Asphalt",
     "Restroom ~782 m: Pelham South Park Headquarters",
     "Water ~485 m",
-    "Park upkeep: strong (94% of 192 inspections passed, 2024+)"
+    "Park upkeep: strong (94% of 201 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -264,10 +264,10 @@
     "Asphalt",
     "Restroom ~88 m: Kaiser Park Zone 1",
     "Water ~54 m",
-    "Park upkeep: mixed (85% of 20 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 21 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -286,7 +286,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 0.59,
+   "score": 0.25,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -300,10 +300,10 @@
     "Asphalt",
     "Restroom ~379 m: Manhattan Beach Zone 2",
     "Water ~34 m",
-    "Park upkeep: strong (90% of 30 inspections passed, 2024+)"
+    "Park upkeep: mixed (88% of 33 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.46,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -319,10 +319,10 @@
     "Restroom ~55 m: Reservoir (Northwest)",
     "Water ~57 m",
     "Subway ~288 m: 96 St",
-    "Park upkeep: strong (96% of 370 inspections passed, 2024+)"
+    "Park upkeep: strong (96% of 388 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 1.88,
+   "score": 1.62,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -336,10 +336,10 @@
     "Asphalt",
     "Restroom ~174 m: Marine Park Zone 1",
     "Water ~37 m",
-    "Park upkeep: mixed (76% of 96 inspections passed, 2024+)"
+    "Park upkeep: mixed (77% of 99 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.36,
+   "band": "closed",
+   "score": 0.38,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -354,10 +354,10 @@
     "Restroom ~52 m: Inwood Hill Park Zone 1",
     "Water ~14 m",
     "Subway ~263 m: Inwood-207 St",
-    "Park upkeep: mixed (77% of 69 inspections passed, 2024+)"
+    "Park upkeep: mixed (78% of 72 inspections passed, 2024+)"
    ],
-   "band": "walk-on",
-   "score": 0.26,
+   "band": "closed",
+   "score": 0.61,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -372,10 +372,10 @@
     "Restroom ~206 m: Lincoln Terrace Park / Arthur S. Somers Playground",
     "Water ~24 m",
     "Subway ~320 m: Sutter Av-Rutland Rd",
-    "Park upkeep: mixed (85% of 26 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 28 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -389,10 +389,10 @@
     "Asphalt",
     "Restroom ~346 m: Major Deegan So. Gas Station",
     "Water ~290 m",
-    "Park upkeep: strong (94% of 178 inspections passed, 2024+)"
+    "Park upkeep: strong (94% of 182 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -407,10 +407,10 @@
     "Restroom ~129 m: Tennis Courts - Forest Parkway",
     "Water ~4 m",
     "Subway ~578 m: Woodhaven Blvd",
-    "Park upkeep: mixed (86% of 151 inspections passed, 2024+)"
+    "Park upkeep: mixed (87% of 156 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -424,10 +424,10 @@
     "Asphalt - lit for night play",
     "Restroom ~46 m: Cunningham Park Indoor Tennis",
     "Water ~30 m",
-    "Park upkeep: mixed (86% of 64 inspections passed, 2024+)"
+    "Park upkeep: mixed (85% of 65 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -442,10 +442,10 @@
     "Restroom ~92 m: St Mary's Playground West",
     "Water ~71 m",
     "Subway ~588 m: 3 Av-149 St",
-    "Park upkeep: mixed (87% of 38 inspections passed, 2024+)"
+    "Park upkeep: mixed (87% of 39 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -462,8 +462,8 @@
     "Subway ~507 m: Bay Ridge-95 St",
     "Park upkeep: poor (57% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -477,10 +477,10 @@
     "Asphalt",
     "Restroom ~33 m: Virginia Principe Playground",
     "Water ~28 m",
-    "Park upkeep: mixed (83% of 12 inspections passed, 2024+)"
+    "Park upkeep: mixed (85% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -495,10 +495,10 @@
     "Planned work: Detective Keith L. Williams Park Track and Field, Tennis Courts and Playground Reconstruction",
     "Restroom ~37 m: Detective Keith L Williams Park",
     "Water ~34 m",
-    "Park upkeep: mixed (85% of 13 inspections passed, 2024+)"
+    "Park upkeep: mixed (79% of 14 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -514,8 +514,8 @@
     "Water ~26 m",
     "Park upkeep: mixed (85% of 34 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -529,10 +529,10 @@
     "Asphalt",
     "Restroom ~64 m: Baisley Pond Park Zone 4",
     "Water ~115 m",
-    "Park upkeep: mixed (85% of 61 inspections passed, 2024+)"
+    "Park upkeep: mixed (85% of 62 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -549,8 +549,8 @@
     "Subway ~810 m: Van Siclen Av",
     "Park upkeep: poor (46% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -567,8 +567,8 @@
     "Subway ~810 m: Beach 60 St",
     "Park upkeep: poor (46% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -583,8 +583,8 @@
     "Water ~72 m",
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -598,10 +598,10 @@
     "Asphalt",
     "Restroom ~64 m: Juniper North Playground Tennis",
     "Water ~50 m",
-    "Park upkeep: mixed (86% of 37 inspections passed, 2024+)"
+    "Park upkeep: mixed (85% of 40 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -615,10 +615,10 @@
     "Asphalt",
     "Restroom ~144 m: Nautilus Playground",
     "Water ~21 m",
-    "Park upkeep: strong (95% of 38 inspections passed, 2024+)"
+    "Park upkeep: strong (95% of 39 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -632,10 +632,10 @@
     "Asphalt",
     "Restroom ~27 m: Ella Fitzgerald Playground",
     "Water ~18 m",
-    "Park upkeep: mixed (82% of 33 inspections passed, 2024+)"
+    "Park upkeep: mixed (83% of 35 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -649,10 +649,10 @@
     "Asphalt",
     "Restroom ~109 m: Springfield Park",
     "Water ~22 m",
-    "Park upkeep: strong (100% of 13 inspections passed, 2024+)"
+    "Park upkeep: strong (93% of 14 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -666,10 +666,10 @@
     "Asphalt",
     "Restroom ~239 m: Baruch Playground",
     "Water ~46 m",
-    "Park upkeep: strong (94% of 17 inspections passed, 2024+)"
+    "Park upkeep: strong (95% of 19 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -684,10 +684,10 @@
     "Restroom ~9 m: Mccarren Park Indoor Tennis",
     "Water ~32 m",
     "Subway ~427 m: Nassau Av",
-    "Park upkeep: mixed (81% of 42 inspections passed, 2024+)"
+    "Park upkeep: mixed (83% of 46 inspections passed, 2024+)"
    ],
-   "band": "walk-on",
-   "score": 0.29,
+   "band": "closed",
+   "score": 0.28,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -704,8 +704,8 @@
     "Subway ~408 m: Harlem-148 St",
     "Park upkeep: mixed (82% of 11 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -720,10 +720,10 @@
     "Restroom ~214 m: Hudson Beach Volleyball Courts & Caf\u00e9",
     "Water ~20 m",
     "Subway ~367 m: Cathedral Pkwy (110 St)",
-    "Park upkeep: strong (91% of 223 inspections passed, 2024+)"
+    "Park upkeep: strong (91% of 231 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.62,
+   "band": "closed",
+   "score": 0.31,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -740,8 +740,8 @@
     "Subway ~393 m: 72 St",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -757,8 +757,8 @@
     "Water ~82 m",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -775,8 +775,8 @@
     "Water ~24 m",
     "Park upkeep: strong (100% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -792,8 +792,8 @@
     "Water ~31 m",
     "Park upkeep: mixed (85% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -809,8 +809,8 @@
     "Water ~16 m",
     "Park upkeep: strong (100% of 14 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -827,8 +827,8 @@
     "Subway ~250 m: Utica Av",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -842,10 +842,10 @@
     "Asphalt",
     "Water ~29 m",
     "Subway ~364 m: Beach 36 St",
-    "Park upkeep: mixed (70% of 10 inspections passed, 2024+)"
+    "Park upkeep: mixed (73% of 11 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -863,8 +863,8 @@
     "Subway ~806 m: 77 St",
     "Park upkeep: mixed (75% of 12 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -879,8 +879,8 @@
     "Water ~36 m",
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -896,8 +896,8 @@
     "Water ~31 m",
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -914,8 +914,8 @@
     "Subway ~839 m: Court St",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -932,8 +932,8 @@
     "Subway ~560 m: Nassau Av",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -948,10 +948,10 @@
     "Restroom ~48 m: Howard Bennett Playground",
     "Water ~18 m",
     "Subway ~208 m: 135 St",
-    "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -968,8 +968,8 @@
     "Subway ~259 m: E 149 St",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -986,8 +986,8 @@
     "Subway ~912 m: Delancey St-Essex St",
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1003,8 +1003,8 @@
     "Water ~44 m",
     "Park upkeep: poor (69% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1021,8 +1021,8 @@
     "Subway ~352 m: Winthrop St",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1037,10 +1037,10 @@
     "Restroom ~87 m: Astoria Heights Playground",
     "Water ~26 m",
     "Subway ~466 m: 46 St",
-    "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
+    "Park upkeep: poor (57% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1058,8 +1058,8 @@
     "Subway ~449 m: Kings Hwy",
     "Park upkeep: poor (43% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1076,8 +1076,8 @@
     "Subway ~272 m: Kingsbridge Rd",
     "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1094,8 +1094,8 @@
     "Subway ~127 m: Harlem-148 St",
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1112,8 +1112,8 @@
     "Subway ~574 m: 135 St",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1130,8 +1130,8 @@
     "Subway ~771 m: 21 St-Queensbridge",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1148,8 +1148,8 @@
     "Subway ~240 m: 125 St",
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1163,10 +1163,10 @@
     "Asphalt",
     "Restroom ~62 m: Walker Park",
     "Water ~40 m",
-    "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1183,8 +1183,8 @@
     "Subway ~578 m: Grand St",
     "Park upkeep: mixed (77% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1201,8 +1201,8 @@
     "Subway ~996 m: Bay Pkwy",
     "Park upkeep: mixed (75% of 12 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1219,8 +1219,8 @@
     "Subway ~309 m: Lafayette Av",
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1237,8 +1237,8 @@
     "Subway ~903 m: Broad Channel",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1255,8 +1255,8 @@
     "Subway ~347 m: Kings Hwy",
     "Park upkeep: mixed (71% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1273,8 +1273,8 @@
     "Subway ~256 m: Grant Av",
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1290,8 +1290,8 @@
     "Water ~27 m",
     "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1308,8 +1308,8 @@
     "Subway ~261 m: Myrtle-Willoughby Avs",
     "Park upkeep: poor (17% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1326,8 +1326,8 @@
     "Subway ~364 m: Cleveland St",
     "Park upkeep: poor (17% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1344,8 +1344,8 @@
     "Subway ~866 m: Jefferson Av",
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1362,8 +1362,8 @@
     "Subway ~325 m: 67 Av",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1380,8 +1380,8 @@
     "Subway ~321 m: 36 Av",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1395,10 +1395,10 @@
     "Asphalt",
     "Restroom ~727 m: Horatio Playground",
     "Water ~20 m",
-    "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1413,8 +1413,8 @@
     "Water ~30 m",
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1431,8 +1431,8 @@
     "Subway ~198 m: Lorimer St",
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1448,10 +1448,10 @@
     "Restroom ~83 m: Haffen Park Playground",
     "Water ~46 m",
     "Subway ~545 m: Baychester Av",
-    "Park upkeep: strong (92% of 12 inspections passed, 2024+)"
+    "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1468,8 +1468,8 @@
     "Subway ~755 m: Baychester Av",
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1484,10 +1484,10 @@
     "Restroom ~159 m: Williamsbridge Oval",
     "Water ~35 m",
     "Subway ~364 m: Norwood-205 St",
-    "Park upkeep: strong (95% of 19 inspections passed, 2024+)"
+    "Park upkeep: strong (90% of 20 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1502,10 +1502,10 @@
     "Restroom ~75 m: Augustus St. Gaudens Playground",
     "Water ~35 m",
     "Subway ~535 m: 3 Av",
-    "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
+    "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1520,10 +1520,10 @@
     "Restroom ~71 m: Washington Market Park",
     "Water ~10 m",
     "Subway ~309 m: Chambers St",
-    "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
+    "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1540,8 +1540,8 @@
     "Subway ~420 m: Kingston-Throop Avs",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1558,8 +1558,8 @@
     "Subway ~364 m: Bay Pkwy",
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1575,8 +1575,8 @@
     "Water ~35 m",
     "Park upkeep: mixed (71% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1592,8 +1592,8 @@
     "Water ~56 m",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1609,8 +1609,8 @@
     "Water ~40 m",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1625,8 +1625,8 @@
     "Restroom ~63 m: Charleston Library, NYPL",
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1641,10 +1641,10 @@
     "Restroom ~101 m: Passerelle",
     "Water ~73 m",
     "Subway ~438 m: Mets-Willets Point",
-    "Park upkeep: mixed (84% of 207 inspections passed, 2024+)"
+    "Park upkeep: mixed (84% of 210 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1659,8 +1659,8 @@
     "Restroom ~39 m: World's Fair Playground",
     "Water ~47 m"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1675,10 +1675,10 @@
     "Restroom ~105 m: North Riverside Blvd and Slopes",
     "Water ~44 m",
     "Subway ~583 m: 72 St",
-    "Park upkeep: strong (97% of 39 inspections passed, 2024+)"
+    "Park upkeep: strong (98% of 40 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1695,8 +1695,8 @@
     "Subway ~742 m: 72 St",
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1713,8 +1713,8 @@
     "Subway ~804 m: 82 St-Jackson Hts",
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "closed",
+   "score": 0.19,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1732,7 +1732,7 @@
     "Subway ~512 m: Houston St"
    ],
    "band": "short",
-   "score": 0.42,
+   "score": 0.61,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -1751,7 +1751,7 @@
     "Subway ~526 m: Roosevelt Island"
    ],
    "band": "indoor",
-   "score": 0.59,
+   "score": 0.25,
    "coverage": "default",
    "demand_source": "none"
   }
