@@ -7,12 +7,12 @@
  "M010": {
   "label": "strong",
   "pct_acceptable": 96,
-  "inspections": 370
+  "inspections": 388
  },
  "Q004": {
-  "label": "strong",
-  "pct_acceptable": 91,
-  "inspections": 23
+  "label": "mixed",
+  "pct_acceptable": 88,
+  "inspections": 25
  },
  "Q298": {
   "label": "strong",
@@ -22,22 +22,22 @@
  "B032": {
   "label": "strong",
   "pct_acceptable": 94,
-  "inspections": 34
+  "inspections": 35
  },
  "Q005": {
   "label": "mixed",
   "pct_acceptable": 85,
-  "inspections": 61
+  "inspections": 62
  },
  "Q012": {
   "label": "mixed",
   "pct_acceptable": 88,
-  "inspections": 25
+  "inspections": 26
  },
  "M144": {
   "label": "strong",
-  "pct_acceptable": 94,
-  "inspections": 17
+  "pct_acceptable": 95,
+  "inspections": 19
  },
  "B244": {
   "label": "mixed",
@@ -52,42 +52,42 @@
  "M104": {
   "label": "strong",
   "pct_acceptable": 100,
-  "inspections": 24
+  "inspections": 25
  },
  "M028": {
   "label": "mixed",
   "pct_acceptable": 78,
-  "inspections": 40
+  "inspections": 41
  },
  "B058": {
   "label": "mixed",
-  "pct_acceptable": 81,
-  "inspections": 42
+  "pct_acceptable": 83,
+  "inspections": 46
  },
  "Q024": {
   "label": "mixed",
-  "pct_acceptable": 80,
-  "inspections": 66
+  "pct_acceptable": 81,
+  "inspections": 68
  },
  "B057": {
   "label": "mixed",
-  "pct_acceptable": 76,
-  "inspections": 96
+  "pct_acceptable": 77,
+  "inspections": 99
  },
  "X092": {
   "label": "strong",
   "pct_acceptable": 94,
-  "inspections": 178
+  "inspections": 182
  },
  "X010": {
   "label": "strong",
   "pct_acceptable": 98,
-  "inspections": 118
+  "inspections": 124
  },
  "B251": {
-  "label": "strong",
-  "pct_acceptable": 90,
-  "inspections": 30
+  "label": "mixed",
+  "pct_acceptable": 88,
+  "inspections": 33
  },
  "Q051": {
   "label": "strong",
@@ -96,13 +96,13 @@
  },
  "Q102": {
   "label": "mixed",
-  "pct_acceptable": 86,
-  "inspections": 37
+  "pct_acceptable": 85,
+  "inspections": 40
  },
  "R031": {
   "label": "strong",
   "pct_acceptable": 94,
-  "inspections": 33
+  "inspections": 34
  },
  "B028": {
   "label": "poor",
@@ -116,33 +116,33 @@
  },
  "Q300A": {
   "label": "mixed",
-  "pct_acceptable": 82,
-  "inspections": 33
+  "pct_acceptable": 83,
+  "inspections": 35
  },
  "Q021": {
   "label": "mixed",
-  "pct_acceptable": 86,
-  "inspections": 64
+  "pct_acceptable": 85,
+  "inspections": 65
  },
  "M042": {
   "label": "mixed",
-  "pct_acceptable": 77,
-  "inspections": 69
+  "pct_acceptable": 78,
+  "inspections": 72
  },
  "B054": {
   "label": "mixed",
-  "pct_acceptable": 85,
-  "inspections": 26
+  "pct_acceptable": 86,
+  "inspections": 28
  },
  "M071": {
   "label": "strong",
   "pct_acceptable": 91,
-  "inspections": 223
+  "inspections": 231
  },
  "Q099": {
   "label": "mixed",
   "pct_acceptable": 84,
-  "inspections": 207
+  "inspections": 210
  },
  "B215": {
   "label": "poor",
@@ -152,12 +152,12 @@
  "Q448": {
   "label": "strong",
   "pct_acceptable": 95,
-  "inspections": 38
+  "inspections": 39
  },
  "Q015": {
   "label": "mixed",
-  "pct_acceptable": 86,
-  "inspections": 151
+  "pct_acceptable": 87,
+  "inspections": 156
  },
  "B007": {
   "label": "mixed",
@@ -167,22 +167,22 @@
  "X039": {
   "label": "strong",
   "pct_acceptable": 94,
-  "inspections": 192
+  "inspections": 201
  },
  "M217": {
   "label": "mixed",
-  "pct_acceptable": 83,
-  "inspections": 6
+  "pct_acceptable": 86,
+  "inspections": 7
  },
  "Q007": {
   "label": "mixed",
-  "pct_acceptable": 70,
-  "inspections": 10
+  "pct_acceptable": 73,
+  "inspections": 11
  },
  "X045": {
   "label": "mixed",
   "pct_acceptable": 87,
-  "inspections": 38
+  "inspections": 39
  },
  "B214": {
   "label": "poor",
@@ -190,14 +190,19 @@
   "inspections": 13
  },
  "R015": {
-  "label": "strong",
-  "pct_acceptable": 100,
-  "inspections": 6
+  "label": "mixed",
+  "pct_acceptable": 86,
+  "inspections": 7
+ },
+ "Q008": {
+  "label": "mixed",
+  "pct_acceptable": 84,
+  "inspections": 25
  },
  "B082": {
   "label": "mixed",
-  "pct_acceptable": 86,
-  "inspections": 50
+  "pct_acceptable": 87,
+  "inspections": 53
  },
  "Q369": {
   "label": "mixed",
@@ -211,18 +216,38 @@
  },
  "M353": {
   "label": "strong",
-  "pct_acceptable": 97,
-  "inspections": 39
+  "pct_acceptable": 98,
+  "inspections": 40
+ },
+ "Q400": {
+  "label": "mixed",
+  "pct_acceptable": 86,
+  "inspections": 7
+ },
+ "M308": {
+  "label": "mixed",
+  "pct_acceptable": 86,
+  "inspections": 7
+ },
+ "Q107": {
+  "label": "strong",
+  "pct_acceptable": 93,
+  "inspections": 14
  },
  "X104": {
   "label": "strong",
-  "pct_acceptable": 95,
-  "inspections": 19
+  "pct_acceptable": 90,
+  "inspections": 20
  },
  "B294": {
   "label": "strong",
   "pct_acceptable": 100,
   "inspections": 6
+ },
+ "B129": {
+  "label": "mixed",
+  "pct_acceptable": 86,
+  "inspections": 21
  },
  "X201": {
   "label": "strong",
@@ -247,7 +272,7 @@
  "X196": {
   "label": "strong",
   "pct_acceptable": 92,
-  "inspections": 12
+  "inspections": 13
  },
  "Q429": {
   "label": "strong",
@@ -264,11 +289,6 @@
   "pct_acceptable": 69,
   "inspections": 13
  },
- "Q008": {
-  "label": "mixed",
-  "pct_acceptable": 83,
-  "inspections": 23
- },
  "M159": {
   "label": "mixed",
   "pct_acceptable": 86,
@@ -283,11 +303,6 @@
   "label": "strong",
   "pct_acceptable": 100,
   "inspections": 6
- },
- "B129": {
-  "label": "mixed",
-  "pct_acceptable": 85,
-  "inspections": 20
  },
  "B050": {
   "label": "poor",
@@ -306,18 +321,13 @@
  },
  "Q131": {
   "label": "mixed",
-  "pct_acceptable": 83,
-  "inspections": 12
+  "pct_acceptable": 85,
+  "inspections": 13
  },
  "B163": {
   "label": "poor",
   "pct_acceptable": 17,
   "inspections": 6
- },
- "Q107": {
-  "label": "strong",
-  "pct_acceptable": 100,
-  "inspections": 13
  },
  "M204": {
   "label": "strong",
@@ -326,13 +336,8 @@
  },
  "Q014": {
   "label": "poor",
-  "pct_acceptable": 67,
-  "inspections": 6
- },
- "Q400": {
-  "label": "mixed",
-  "pct_acceptable": 83,
-  "inspections": 6
+  "pct_acceptable": 57,
+  "inspections": 7
  },
  "R129": {
   "label": "strong",
@@ -377,7 +382,7 @@
  "M227": {
   "label": "strong",
   "pct_acceptable": 100,
-  "inspections": 6
+  "inspections": 7
  },
  "B068": {
   "label": "mixed",
@@ -386,8 +391,8 @@
  },
  "Q121": {
   "label": "mixed",
-  "pct_acceptable": 85,
-  "inspections": 13
+  "pct_acceptable": 79,
+  "inspections": 14
  },
  "R153": {
   "label": "strong",
@@ -464,15 +469,10 @@
   "pct_acceptable": 50,
   "inspections": 6
  },
- "M308": {
-  "label": "mixed",
-  "pct_acceptable": 83,
-  "inspections": 6
- },
  "B267": {
   "label": "poor",
   "pct_acceptable": 67,
   "inspections": 6
  },
- "_generated_at": "2026-11-02T19:33:34+00:00"
+ "_generated_at": "2026-12-05T18:05:44+00:00"
 }
