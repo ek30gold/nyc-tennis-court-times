@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T16:59:31-05:00",
+ "generated_at": "2026-12-19T19:45:36-05:00",
  "weather": {
   "precip_now": 0,
   "precip_last_6h_mm": 0,
-  "temperature_c": 1.9,
-  "wind_kmh": 2.6,
-  "gust_kmh": 13.0
+  "temperature_c": 0.6,
+  "wind_kmh": 8.0,
+  "gust_kmh": 18.0
  },
  "closures": [],
  "scores": [
@@ -75,7 +75,7 @@
     "Subway ~512 m: Cleveland St"
    ],
    "band": "walk-on",
-   "score": 0.25,
+   "score": 0.19,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -127,8 +127,8 @@
     "Subway ~661 m: 174 St",
     "Park upkeep: strong (98% of 124 inspections passed, 2024+)"
    ],
-   "band": "short",
-   "score": 0.39,
+   "band": "walk-on",
+   "score": 0.3,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -162,8 +162,8 @@
     "Park upkeep: mixed (81% of 68 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.52,
-   "coverage": "curve",
+   "score": 0.14,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -180,7 +180,7 @@
     "Park upkeep: mixed (88% of 25 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.25,
+   "score": 0.33,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -302,7 +302,7 @@
     "Park upkeep: mixed (88% of 33 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.28,
+   "score": 0.36,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -321,8 +321,8 @@
     "Park upkeep: strong (96% of 388 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 1.88,
-   "coverage": "curve",
+   "score": 0.63,
+   "coverage": "lore",
    "demand_source": "none"
   },
   {
@@ -338,7 +338,7 @@
     "Park upkeep: mixed (77% of 99 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.39,
+   "score": 0.19,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -356,7 +356,7 @@
     "Park upkeep: mixed (78% of 72 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.33,
+   "score": 0.47,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -1731,7 +1731,7 @@
     "Subway ~512 m: Houston St"
    ],
    "band": "short",
-   "score": 0.41,
+   "score": 0.39,
    "coverage": "curve",
    "demand_source": "none"
   },
