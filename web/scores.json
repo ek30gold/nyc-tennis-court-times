@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T16:27:00-05:00",
+ "generated_at": "2026-12-20T20:07:19-05:00",
  "weather": {
   "precip_now": 0,
   "precip_last_6h_mm": 0,
-  "temperature_c": 5.2,
-  "wind_kmh": 10.2,
-  "gust_kmh": 24.5
+  "temperature_c": 5.0,
+  "wind_kmh": 9.1,
+  "gust_kmh": 22.3
  },
  "closures": [],
  "scores": [
@@ -74,9 +74,9 @@
     "Water ~36 m",
     "Subway ~512 m: Cleveland St"
    ],
-   "band": "short",
-   "score": 0.65,
-   "coverage": "curve",
+   "band": "walk-on",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -162,8 +162,8 @@
     "Park upkeep: mixed (81% of 68 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.58,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -180,8 +180,8 @@
     "Park upkeep: mixed (88% of 25 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.37,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -198,8 +198,8 @@
     "Park upkeep: mixed (78% of 41 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.27,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -302,8 +302,8 @@
     "Park upkeep: mixed (88% of 33 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.34,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -321,8 +321,8 @@
     "Park upkeep: strong (96% of 388 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 1.5,
-   "coverage": "curve",
+   "score": 0.63,
+   "coverage": "lore",
    "demand_source": "none"
   },
   {
@@ -338,8 +338,8 @@
     "Park upkeep: mixed (77% of 99 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.54,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -356,8 +356,8 @@
     "Park upkeep: mixed (78% of 72 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.48,
-   "coverage": "curve",
+   "score": 0.17,
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -686,7 +686,7 @@
     "Park upkeep: mixed (83% of 46 inspections passed, 2024+)"
    ],
    "band": "closed",
-   "score": 0.49,
+   "score": 0.43,
    "coverage": "curve",
    "demand_source": "none"
   },
@@ -1730,8 +1730,8 @@
     "Water ~483 m",
     "Subway ~512 m: Houston St"
    ],
-   "band": "short",
-   "score": 0.48,
+   "band": "walk-on",
+   "score": 0.2,
    "coverage": "curve",
    "demand_source": "none"
   },
