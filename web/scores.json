@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T02:11:37-05:00",
+ "generated_at": "2026-12-21T12:49:21-05:00",
  "weather": {
   "precip_now": 0,
   "precip_last_6h_mm": 0,
-  "temperature_c": 5.0,
-  "wind_kmh": 13.4,
-  "gust_kmh": 33.8
+  "temperature_c": 11.2,
+  "wind_kmh": 25.0,
+  "gust_kmh": 51.1
  },
  "closures": [],
  "scores": [
@@ -23,7 +23,7 @@
     "Park upkeep: mixed (88% of 26 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -41,7 +41,7 @@
     "Park upkeep: mixed (87% of 53 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -58,7 +58,7 @@
     "Park upkeep: poor (65% of 34 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -75,8 +75,8 @@
     "Subway ~512 m: Cleveland St"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.12,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -92,7 +92,7 @@
     "Park upkeep: strong (100% of 25 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -110,7 +110,7 @@
     "Park upkeep: strong (94% of 35 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.04,
+   "score": 0.14,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -128,8 +128,8 @@
     "Park upkeep: strong (98% of 124 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.26,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -145,7 +145,7 @@
     "Park upkeep: mixed (84% of 25 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -162,8 +162,8 @@
     "Park upkeep: mixed (81% of 68 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.22,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -180,8 +180,8 @@
     "Park upkeep: mixed (88% of 25 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.24,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -198,8 +198,8 @@
     "Park upkeep: mixed (78% of 41 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.28,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -215,7 +215,7 @@
     "Park upkeep: strong (94% of 34 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -232,7 +232,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -249,7 +249,7 @@
     "Park upkeep: strong (94% of 201 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -266,7 +266,7 @@
     "Park upkeep: mixed (86% of 21 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -285,7 +285,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 0.05,
+   "score": 0.25,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -302,8 +302,8 @@
     "Park upkeep: mixed (88% of 33 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.22,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -321,8 +321,8 @@
     "Park upkeep: strong (96% of 388 inspections passed, 2024+)"
    ],
    "band": "indoor",
-   "score": 0.12,
-   "coverage": "lore",
+   "score": 0.5,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -338,8 +338,8 @@
     "Park upkeep: mixed (77% of 99 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.26,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -356,8 +356,8 @@
     "Park upkeep: mixed (78% of 72 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.22,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -374,7 +374,7 @@
     "Park upkeep: mixed (86% of 28 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -391,7 +391,7 @@
     "Park upkeep: strong (94% of 182 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -409,7 +409,7 @@
     "Park upkeep: mixed (87% of 156 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -426,7 +426,7 @@
     "Park upkeep: mixed (85% of 65 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -444,7 +444,7 @@
     "Park upkeep: mixed (87% of 39 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -462,7 +462,7 @@
     "Park upkeep: poor (57% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -479,7 +479,7 @@
     "Park upkeep: mixed (85% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -497,7 +497,7 @@
     "Park upkeep: mixed (79% of 14 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -514,7 +514,7 @@
     "Park upkeep: mixed (85% of 34 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -531,7 +531,7 @@
     "Park upkeep: mixed (85% of 62 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -549,7 +549,7 @@
     "Park upkeep: poor (46% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -567,7 +567,7 @@
     "Park upkeep: poor (46% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -583,7 +583,7 @@
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -600,7 +600,7 @@
     "Park upkeep: mixed (85% of 40 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -617,7 +617,7 @@
     "Park upkeep: strong (95% of 39 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -634,7 +634,7 @@
     "Park upkeep: mixed (83% of 35 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -651,7 +651,7 @@
     "Park upkeep: strong (93% of 14 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -668,7 +668,7 @@
     "Park upkeep: strong (95% of 19 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -686,8 +686,8 @@
     "Park upkeep: mixed (83% of 46 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.05,
-   "coverage": "lore",
+   "score": 0.18,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -704,7 +704,7 @@
     "Park upkeep: mixed (82% of 11 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -722,7 +722,7 @@
     "Park upkeep: strong (91% of 231 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.04,
+   "score": 0.16,
    "coverage": "lore",
    "demand_source": "none"
   },
@@ -740,7 +740,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -757,7 +757,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -775,7 +775,7 @@
     "Park upkeep: strong (100% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -792,7 +792,7 @@
     "Park upkeep: mixed (85% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -809,7 +809,7 @@
     "Park upkeep: strong (100% of 14 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -827,7 +827,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -844,7 +844,7 @@
     "Park upkeep: mixed (73% of 11 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -863,7 +863,7 @@
     "Park upkeep: mixed (75% of 12 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -879,7 +879,7 @@
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -896,7 +896,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -914,7 +914,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -932,7 +932,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -950,7 +950,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -968,7 +968,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -986,7 +986,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1003,7 +1003,7 @@
     "Park upkeep: poor (69% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1021,7 +1021,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1039,7 +1039,7 @@
     "Park upkeep: poor (57% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1058,7 +1058,7 @@
     "Park upkeep: poor (43% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1076,7 +1076,7 @@
     "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1094,7 +1094,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1112,7 +1112,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1130,7 +1130,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1148,7 +1148,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1165,7 +1165,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1183,7 +1183,7 @@
     "Park upkeep: mixed (77% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1201,7 +1201,7 @@
     "Park upkeep: mixed (75% of 12 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1219,7 +1219,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1237,7 +1237,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1255,7 +1255,7 @@
     "Park upkeep: mixed (71% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1273,7 +1273,7 @@
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1290,7 +1290,7 @@
     "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1308,7 +1308,7 @@
     "Park upkeep: poor (17% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1326,7 +1326,7 @@
     "Park upkeep: poor (17% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1344,7 +1344,7 @@
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1362,7 +1362,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1380,7 +1380,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1397,7 +1397,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1413,7 +1413,7 @@
     "Park upkeep: poor (50% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1431,7 +1431,7 @@
     "Park upkeep: mixed (83% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1450,7 +1450,7 @@
     "Park upkeep: strong (92% of 13 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1468,7 +1468,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1486,7 +1486,7 @@
     "Park upkeep: strong (90% of 20 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1504,7 +1504,7 @@
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1522,7 +1522,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1540,7 +1540,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1558,7 +1558,7 @@
     "Park upkeep: poor (67% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1575,7 +1575,7 @@
     "Park upkeep: mixed (71% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1592,7 +1592,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1609,7 +1609,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1625,7 +1625,7 @@
     "Park upkeep: strong (100% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1643,7 +1643,7 @@
     "Park upkeep: mixed (84% of 210 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1659,7 +1659,7 @@
     "Water ~47 m"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1677,7 +1677,7 @@
     "Park upkeep: strong (98% of 40 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1695,7 +1695,7 @@
     "Park upkeep: mixed (86% of 7 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1713,7 +1713,7 @@
     "Park upkeep: strong (100% of 6 inspections passed, 2024+)"
    ],
    "band": "walk-on",
-   "score": 0.03,
+   "score": 0.1,
    "coverage": "default",
    "demand_source": "none"
   },
@@ -1731,8 +1731,8 @@
     "Subway ~512 m: Houston St"
    ],
    "band": "walk-on",
-   "score": 0.03,
-   "coverage": "default",
+   "score": 0.22,
+   "coverage": "curve",
    "demand_source": "none"
   },
   {
@@ -1750,7 +1750,7 @@
     "Subway ~526 m: Roosevelt Island"
    ],
    "band": "indoor",
-   "score": 0.05,
+   "score": 0.25,
    "coverage": "default",
    "demand_source": "none"
   }
