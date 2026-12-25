@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T18:24:43-05:00",
+ "generated_at": "2026-12-25T00:43:39-05:00",
  "weather": {
-  "precip_now": 0.2,
-  "precip_last_6h_mm": 9.8,
-  "temperature_c": 16.8,
-  "wind_kmh": 13.3,
-  "gust_kmh": 23.8
+  "precip_now": 0.5,
+  "precip_last_6h_mm": 8.1,
+  "temperature_c": 14.2,
+  "wind_kmh": 11.3,
+  "gust_kmh": 20.9
  },
  "closures": [],
  "scores": [
@@ -76,7 +76,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -129,7 +129,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -163,7 +163,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -181,7 +181,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -199,7 +199,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -303,7 +303,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -322,7 +322,7 @@
    ],
    "band": "indoor",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "lore",
    "demand_source": "none"
   },
   {
@@ -339,7 +339,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -357,7 +357,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
@@ -687,7 +687,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "lore",
    "demand_source": "none"
   },
   {
@@ -1732,7 +1732,7 @@
    ],
    "band": "closed",
    "score": 0.0,
-   "coverage": "curve",
+   "coverage": "default",
    "demand_source": "none"
   },
   {
